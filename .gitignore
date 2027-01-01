@@ -1,0 +1,18 @@
+# Compiled binaries
+*.exe
+*.out
+program
+a.out
+
+# Object files
+*.o
+*.obj
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
